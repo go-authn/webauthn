@@ -80,7 +80,7 @@ passkey reports zero throughout and is not refused. Credential-ID uniqueness
 - Fuzz targets for the CBOR decoder (re-encoding must reproduce the input),
   authenticator data, attestation objects, COSE keys, assertions and client data;
   the corpus is committed under `testdata/fuzz`.
-- CI: Linux, macOS, Windows; race detector; 100 % coverage gate; fuzz smoke
+- CI: Linux, Windows; race detector; 100 % coverage gate; fuzz smoke
   lanes; `govulncheck`; builds for eight architectures, with six run under qemu.
 
 ## Licence
